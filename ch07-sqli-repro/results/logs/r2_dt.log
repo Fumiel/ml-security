@@ -1,0 +1,5 @@
+R4a_chapter7 {'criterion': 'entropy', 'max_depth': 1} trials=1957 acc=96.71751% 3847 0 198 1987
+R4b_practice {'criterion': 'entropy', 'max_depth': 39} trials=1953 acc=98.30902% 3813 34 68 2117
+[saved] figures/r2_dt_confusion.png/.svg
+{'accuracy_min': 0.982261273209549, 'accuracy_max': 0.9832559681697612, 'book_cm_reproduced_by_random_state': [28, 44]}
+[saved] results/r2_dt.json

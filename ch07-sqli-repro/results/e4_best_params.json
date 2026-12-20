@@ -1,0 +1,28 @@
+{
+  "manual+dt": {
+    "criterion": "gini",
+    "max_depth": 6
+  },
+  "manual+lgbm": {
+    "n_estimators": 465,
+    "learning_rate": 0.04064929521264007,
+    "num_leaves": 6,
+    "min_child_samples": 17,
+    "colsample_bytree": 0.6824891823855164,
+    "subsample": 0.9868800046475596,
+    "reg_lambda": 6.15441442267035e-07
+  },
+  "tfidf+dt": {
+    "criterion": "entropy",
+    "max_depth": 39
+  },
+  "tfidf+lgbm": {
+    "n_estimators": 390,
+    "learning_rate": 0.2651225974297431,
+    "num_leaves": 11,
+    "min_child_samples": 53,
+    "colsample_bytree": 0.7173369518517427,
+    "subsample": 0.7840222805469661,
+    "reg_lambda": 2.1397830580893276
+  }
+}

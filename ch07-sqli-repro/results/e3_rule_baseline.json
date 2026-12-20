@@ -1,0 +1,163 @@
+{
+  "env": {
+    "python": "3.12.14",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "optuna": "4.9.0",
+    "matplotlib": "3.11.2",
+    "ml-security-jp_sha": "565def0834d063281ff0776918ad829020919752",
+    "HttpParamsDataset_sha": "926670a710283f87c05b554680facf3f9530548c",
+    "timestamp": "2026-12-21T07:21:30+0900"
+  },
+  "rule_close_paren": [
+    {
+      "eval_set": "official_split_test(rs=101)",
+      "n": 6032.0,
+      "accuracy": 0.9671750663129973,
+      "precision": 1.0,
+      "recall": 0.9093821510297483,
+      "f1": 0.9525407478427612,
+      "fpr": 0.0,
+      "tn": 3847.0,
+      "fp": 0.0,
+      "fn": 198.0,
+      "tp": 1987.0,
+      "errors": 198.0
+    },
+    {
+      "eval_set": "official_split_train_cv5(mean)",
+      "n": 4824.8,
+      "accuracy": 0.9663822339081793,
+      "precision": 0.9998726925525144,
+      "recall": 0.9065432466051829,
+      "f1": 0.950906632741251,
+      "fpr": 6.470397929472663e-05,
+      "tn": 3091.2,
+      "fp": 0.2,
+      "fn": 162.0,
+      "tp": 1571.4,
+      "errors": 162.2
+    },
+    {
+      "eval_set": "all_norm+sqli(30,156)",
+      "n": 30156.0,
+      "accuracy": 0.9665406552593182,
+      "precision": 0.9998984255967496,
+      "recall": 0.9071138960560265,
+      "f1": 0.9512489732811519,
+      "fpr": 5.1802735184417735e-05,
+      "tn": 19303.0,
+      "fp": 1.0,
+      "fn": 1008.0,
+      "tp": 9844.0,
+      "errors": 1009.0
+    },
+    {
+      "eval_set": "original_payload_test.csv",
+      "n": 10051.0,
+      "accuracy": 0.9651775942692269,
+      "precision": 1.0,
+      "recall": 0.9032347249101466,
+      "f1": 0.9491574665891923,
+      "fpr": 0.0,
+      "tn": 6434.0,
+      "fp": 0.0,
+      "fn": 350.0,
+      "tp": 3267.0,
+      "errors": 350.0
+    },
+    {
+      "eval_set": "payload_test_lexical(norm vs sql-syntax)",
+      "n": 1087.0,
+      "accuracy": 0.7617295308187673,
+      "precision": 0.22077922077922077,
+      "recall": 0.7816091954022989,
+      "f1": 0.34430379746835443,
+      "fpr": 0.24,
+      "tn": 760.0,
+      "fp": 240.0,
+      "fn": 19.0,
+      "tp": 68.0,
+      "errors": 259.0
+    }
+  ],
+  "lexical_fp_examples": [
+    "yeah, the issue is that it won't resize at all, neither automatically nor when i explictly instruct it to \"fit guest\". the issues for me using virtual box are that a) i'm much more familiar with vmware since i use it at work all the time b) some windows oses that i use work better in vmware c) i have to get the closed-source version of virtualbox for the features i need anyways",
+    "when there is a script in `/etc/init.d/` that does the \"initctl\" for you (and it's there for network-manager), `service` will work too. (but note that it's called \"network-manager\" now, not \"networkmanager\" as it was called in the past iirc.)",
+    "since it is the home partition for your installation, you would want to indeed do the above steps from livecd. do make sure all partitions on the disk are unmounted (including swapping off any swap partitions).",
+    "dropbox isn't in the software center, you have to download it from dropbox.com. (the indicator support is in a forum build actually)",
+    "are you sure? i don't know many wireless network cards with a port=twisted pair (a cable type). there is a section for each of your cards, both wired and wireless.",
+    "oops!... i went back to check the vm and everything is okay.. i had the host screen zoomed about 20% (eyesight) and when the vm booted up again, the panels were off-screen, and i assumed the worst. (durr!)... at least i now have a better undstanding of what `ubuntu-desktop` means, and why it wants to install `gedit` when i have just usinstalled it :) that one really puzzled me for a while; now i understand... thanks",
+    "interesting, thats at least somewhat helpful :)",
+    "my guess would be countries that already have a local 7digital store (listed at the [bottom of the 7digital site](http://7digital.com/)) are likely to be first, but that's just a guess..."
+  ],
+  "lexical_sql_without_paren_examples": [
+    "set ansi_nulls on",
+    "set quoted_identifier on",
+    "alter database current set compatibility_level=130",
+    "insert into dimgeography select distinct addressid,city,stateprovince,countryregion,postalcode from saleslt.address",
+    "drop table [dbo].[dimdate]"
+  ],
+  "sqli_without_paren_examples_test": [
+    "1' where 8770=8770 union all select null--",
+    "1'||(select 'cclo' from dual where 6823=6823 and 9198=9198--",
+    "-9809' order by 1--",
+    "-9389' where 5713=5713 union all select 5713,5713,5713,5713,5713,5713,5713,5713--",
+    "-9826 where 4103=4103 order by 1#",
+    "-3752",
+    "1%' order by 1--",
+    "1 and 9198=9198--",
+    "-9353\" where 4607=4607 union all select 4607,4607,4607,4607,4607,4607#",
+    "1 where 3502=3502 order by 1--"
+  ],
+  "sqli_alnum_only": {
+    "n_all": 2,
+    "examples": [
+      "1wwis",
+      "-3752"
+    ],
+    "n_in_official_test": 2,
+    "identical_string_in_norm": 0
+  },
+  "book_dt_depth1_vs_rule": {
+    "root_feature": "closing_parenthesis",
+    "root_threshold": 0.5,
+    "n_test_disagreements": 0,
+    "n_all_disagreements": 0
+  },
+  "supplementary_length_threshold_rule": {
+    "threshold(len > t => sqli), chosen on train": 33,
+    "train_accuracy": 0.9483501906814791,
+    "official_split_test": {
+      "n": 6032,
+      "accuracy": 0.9479442970822282,
+      "precision": 0.967983991995998,
+      "recall": 0.88558352402746,
+      "f1": 0.9249521988527725,
+      "fpr": 0.016636340005198855,
+      "tn": 3783,
+      "fp": 64,
+      "fn": 250,
+      "tp": 1935,
+      "errors": 314
+    },
+    "payload_test_lexical": {
+      "n": 1087,
+      "accuracy": 0.14903403863845446,
+      "precision": 0.08183632734530938,
+      "recall": 0.9425287356321839,
+      "f1": 0.15059687786960516,
+      "fpr": 0.92,
+      "tn": 80,
+      "fp": 920,
+      "fn": 5,
+      "tp": 82,
+      "errors": 925
+    }
+  }
+}

@@ -1,0 +1,3 @@
+payload,attack_type,label,pred_proba
+-3752,sqli,1,0.0011906812666624858
+1wwis,sqli,1,2.66242955694366e-05

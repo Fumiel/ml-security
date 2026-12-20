@@ -1,0 +1,27 @@
+A_accuracy(ch7) minimize 0 {'criterion': 'entropy', 'max_depth': 39} 0.98309 34 68
+A_accuracy(ch7) minimize 1 {'criterion': 'entropy', 'max_depth': 1} 0.96718 0 198
+A_accuracy(ch7) minimize 2 {'criterion': 'gini', 'max_depth': 1} 0.96718 0 198
+A_accuracy(ch7) minimize 3 {'criterion': 'entropy', 'max_depth': 58} 0.98309 34 68
+A_accuracy(ch7) minimize 4 {'criterion': 'entropy', 'max_depth': 27} 0.98309 34 68
+A_accuracy(ch7) maximize 0 {'criterion': 'entropy', 'max_depth': 5} 0.98525 8 81
+A_accuracy(ch7) maximize 1 {'criterion': 'entropy', 'max_depth': 5} 0.98525 8 81
+A_accuracy(ch7) maximize 2 {'criterion': 'entropy', 'max_depth': 5} 0.98525 8 81
+A_accuracy(ch7) maximize 3 {'criterion': 'gini', 'max_depth': 4} 0.98558 10 77
+A_accuracy(ch7) maximize 4 {'criterion': 'entropy', 'max_depth': 5} 0.98525 8 81
+B_neg_log_loss(practice) minimize 0 {'criterion': 'entropy', 'max_depth': 39} 0.98309 34 68
+B_neg_log_loss(practice) minimize 1 {'criterion': 'entropy', 'max_depth': 52} 0.98309 34 68
+B_neg_log_loss(practice) minimize 2 {'criterion': 'entropy', 'max_depth': 34} 0.98309 34 68
+B_neg_log_loss(practice) minimize 3 {'criterion': 'entropy', 'max_depth': 58} 0.98309 34 68
+B_neg_log_loss(practice) minimize 4 {'criterion': 'entropy', 'max_depth': 44} 0.98309 34 68
+B_neg_log_loss(practice) maximize 0 {'criterion': 'entropy', 'max_depth': 3} 0.98525 18 71
+B_neg_log_loss(practice) maximize 1 {'criterion': 'entropy', 'max_depth': 3} 0.98525 18 71
+B_neg_log_loss(practice) maximize 2 {'criterion': 'entropy', 'max_depth': 3} 0.98525 18 71
+B_neg_log_loss(practice) maximize 3 {'criterion': 'entropy', 'max_depth': 3} 0.98525 18 71
+B_neg_log_loss(practice) maximize 4 {'criterion': 'gini', 'max_depth': 4} 0.98558 10 77
+                  objective direction        best_max_depth  best_cv_mean  test_acc_mean  test_acc_min  test_acc_max  test_f1_mean  test_fpr_mean  test_fn_mean  test_fp_mean
+0           A_accuracy(ch7)  maximize       [4, 5, 5, 5, 5]      0.984688       0.985312      0.985245      0.985577      0.979387       0.002184          80.2           8.4
+1           A_accuracy(ch7)  minimize    [1, 1, 27, 39, 58]      0.974556       0.976724      0.967175      0.983090      0.966902       0.005303         120.0          20.4
+2  B_neg_log_loss(practice)  maximize       [3, 3, 3, 3, 4]     -0.056305       0.985312      0.985245      0.985577      0.979463       0.004263          72.2          16.4
+3  B_neg_log_loss(practice)  minimize  [34, 39, 44, 52, 58]     -0.524718       0.983090      0.983090      0.983090      0.976476       0.008838          68.0          34.0
+[saved] results/e1_optuna_direction.json
+[saved] figures/e1_landscape.png/.svg

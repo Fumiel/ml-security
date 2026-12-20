@@ -1,0 +1,168 @@
+{
+  "env": {
+    "python": "3.12.14",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "optuna": "4.9.0",
+    "matplotlib": "3.11.2",
+    "ml-security-jp_sha": "565def0834d063281ff0776918ad829020919752",
+    "HttpParamsDataset_sha": "926670a710283f87c05b554680facf3f9530548c",
+    "timestamp": "2026-12-21T07:11:43+0900"
+  },
+  "lgbm": {
+    "elapsed_sec": 405.77070116996765,
+    "best_logloss": 0.0009870597554033338,
+    "best_params": {
+      "objective": "binary",
+      "metric": "binary_logloss",
+      "verbosity": -1,
+      "boosting_type": "gbdt",
+      "feature_pre_filter": false,
+      "lambda_l1": 0.0,
+      "lambda_l2": 0.0,
+      "num_leaves": 166,
+      "feature_fraction": 0.5,
+      "bagging_fraction": 1.0,
+      "bagging_freq": 0,
+      "min_child_samples": 5
+    },
+    "test": {
+      "n": 6032,
+      "accuracy": 0.9996684350132626,
+      "precision": 1.0,
+      "recall": 0.9990846681922196,
+      "f1": 0.9995421245421245,
+      "fpr": 0.0,
+      "tn": 3847,
+      "fp": 0,
+      "fn": 2,
+      "tp": 2183,
+      "errors": 2
+    },
+    "book_notebook": {
+      "accuracy": 0.9996684,
+      "cm": [
+        [
+          3847,
+          0
+        ],
+        [
+          2,
+          2183
+        ]
+      ],
+      "best_params": {
+        "lambda_l1": 1.6055926159789167e-08,
+        "lambda_l2": 7.66432779011447e-06,
+        "num_leaves": 44,
+        "feature_fraction": 0.5,
+        "bagging_fraction": 1.0,
+        "bagging_freq": 0
+      }
+    }
+  },
+  "xgb": {
+    "elapsed_sec": 6.5933449268341064,
+    "n_trials": 30,
+    "best_params": {
+      "eta": 0.00024575820789209964,
+      "gamma": 0.0052664132043252,
+      "max_depth": 13,
+      "min_child_weight": 0.00022859433522173892,
+      "max_delta_step": 2.4504079607415953e-05,
+      "subsample": 0.6458941130666561,
+      "reg_lambda": 437.5872112626925,
+      "reg_alpha": 891.7730007820797
+    },
+    "objective_unique_values": [
+      0.000331564987
+    ],
+    "best_trial_number": 0,
+    "test_as_in_book_code(np.rint(preds)=LightGBM)": {
+      "n": 6032,
+      "accuracy": 0.9996684350132626,
+      "precision": 1.0,
+      "recall": 0.9990846681922196,
+      "f1": 0.9995421245421245,
+      "fpr": 0.0,
+      "tn": 3847,
+      "fp": 0,
+      "fn": 2,
+      "tp": 2183,
+      "errors": 2
+    },
+    "test_xgb_own_predictions(diagnostic)": {
+      "n": 6032,
+      "accuracy": 0.6377652519893899,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "tn": 3847,
+      "fp": 0,
+      "fn": 2185,
+      "tp": 0,
+      "errors": 2185
+    },
+    "accuracy_xgb_own_official_formula": 0.6377652519893899,
+    "xgb_pred_range": [
+      0.35926878452301025,
+      0.35926878452301025
+    ],
+    "xgb_own_accuracy_over_trials": {
+      "min": 0.6377652519893899,
+      "max": 0.6377652519893899
+    },
+    "book_notebook": {
+      "accuracy": 0.9996684,
+      "cm": [
+        [
+          3847,
+          0
+        ],
+        [
+          2,
+          2183
+        ]
+      ],
+      "objective_value_all_trials": 0.0003315649867373649
+    }
+  },
+  "ensemble": {
+    "test": {
+      "n": 6032,
+      "accuracy": 0.9996684350132626,
+      "precision": 1.0,
+      "recall": 0.9990846681922196,
+      "f1": 0.9995421245421245,
+      "fpr": 0.0,
+      "tn": 3847,
+      "fp": 0,
+      "fn": 2,
+      "tp": 2183,
+      "errors": 2
+    },
+    "n_decisions_changed_vs_lgbm_alone": 0,
+    "n_preds_ans_exactly_0.5": 0,
+    "accuracy_official_formula": 0.9996684350132626,
+    "n_rint_outside_0_1": 0,
+    "book_notebook": {
+      "accuracy": 0.9996684,
+      "cm": [
+        [
+          3847,
+          0
+        ],
+        [
+          2,
+          2183
+        ]
+      ]
+    }
+  }
+}

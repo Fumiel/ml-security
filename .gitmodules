@@ -1,0 +1,6 @@
+[submodule "ml-security-jp"]
+	path = ml-security-jp
+	url = https://github.com/oreilly-japan/ml-security-jp.git
+[submodule "HttpParamsDataset"]
+	path = HttpParamsDataset
+	url = https://github.com/Morzeux/HttpParamsDataset.git

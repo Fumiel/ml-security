@@ -1,0 +1,5 @@
+Best score (1 - logloss, 公式の表示): 0.9989383487946178 elapsed 712.4907917976379
+Best params: {'objective': 'binary', 'metric': 'binary_logloss', 'verbosity': -1, 'boosting_type': 'gbdt', 'feature_pre_filter': False, 'lambda_l1': 1.6995604331872413e-05, 'lambda_l2': 2.728858701890845e-07, 'num_leaves': 177, 'feature_fraction': 0.5, 'bagging_fraction': 0.5765844256578287, 'bagging_freq': 6, 'min_child_samples': 20}
+Accuracy: 99.96684 % [[3847, 0], [2, 2183]]
+[saved] figures/r3_lgbm_confusion.png/.svg
+[saved] results/r3_lgbm.json

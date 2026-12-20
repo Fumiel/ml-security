@@ -1,0 +1,36 @@
+{'payload_full': {'rows': 31067, 'unique_payloads': 31067, 'duplicate_rows': 0, 'duplicate_rows_by_attack_type': {}, 'payloads_with_conflicting_attack_type': 0}, 'payload_train': {'rows': 20712, 'unique_payloads': 20712, 'duplicate_rows': 0, 'duplicate_rows_by_attack_type': {}, 'payloads_with_conflicting_attack_type': 0}, 'payload_test': {'rows': 10355, 'unique_payloads': 10355, 'duplicate_rows': 0, 'duplicate_rows_by_attack_type': {}, 'payloads_with_conflicting_attack_type': 0}, 'norm+sqli_concat': {'rows': 30156, 'unique_payloads': 30156, 'duplicate_rows': 0}, 'original_split_overlap': {'test_rows_with_exact_payload_in_train': 0}, 'official_random_split_overlap': {'test_rows_with_exact_payload_in_train': 0}, 'full_vs_train+test': {'full_rows': 31067, 'train+test_rows': 31067, 'same_multiset': True}}
+{'template': {'norm': 0.301273719781648, 'sqli': 0.36613272311212813}, 'core': {'norm': 0.30153366259422926, 'sqli': 0.7189931350114417}, 'group': {'norm': 0.2994541200935794, 'sqli': 0.7185354691075515}}
+                     split class  n_test    median  share>=0.9  share>=0.99  share>=0.8      mean
+0  random(official rs=101)  norm    3847  0.464367    0.007538     0.000000    0.038991  0.480885
+1  random(official rs=101)  sqli    2185  0.865024    0.438902     0.131808    0.566133  0.755532
+2             group(seed0)  norm    2428  0.465980    0.008237     0.000412    0.040362  0.471047
+3             group(seed0)  sqli    1954  0.813095    0.327021     0.002559    0.526100  0.743321
+                               scheme    condition  n_runs  acc_mean  acc_std  precision   recall  f1_mean  fpr_mean  fp_mean  fn_mean
+0               random_official_rs101     rule ')'       1   0.96718      NaN    1.00000  0.90938  0.95254   0.00000      0.0    198.0
+1               random_official_rs101    manual+dt       1   0.98525      NaN    0.99481  0.96430  0.97932   0.00286     11.0     78.0
+2               random_official_rs101  manual+lgbm       1   0.98541      NaN    0.99434  0.96522  0.97956   0.00312     12.0     76.0
+3               random_official_rs101     tfidf+dt       1   0.99917      NaN    0.99908  0.99863  0.99886   0.00052      2.0      3.0
+4               random_official_rs101   tfidf+lgbm       1   0.99967      NaN    1.00000  0.99908  0.99954   0.00000      0.0      2.0
+5                   random_stratified     rule ')'       5   0.96628  0.00201    1.00000  0.90631  0.95085   0.00000      0.0    203.4
+6                   random_stratified    manual+dt       5   0.98435  0.00078    0.99419  0.96214  0.97790   0.00316     12.2     82.2
+7                   random_stratified  manual+lgbm       5   0.98511  0.00034    0.99534  0.96315  0.97898   0.00254      9.8     80.0
+8                   random_stratified     tfidf+dt       5   0.99930  0.00040    0.99908  0.99899  0.99903   0.00052      2.0      2.2
+9                   random_stratified   tfidf+lgbm       5   0.99967  0.00020    0.99982  0.99926  0.99954   0.00010      0.4      1.6
+10         group_StratifiedGroupKFold     rule ')'       5   0.95729  0.02418    1.00000  0.91084  0.95283   0.00000      0.0    213.8
+11         group_StratifiedGroupKFold    manual+dt       5   0.98312  0.00797    0.99566  0.96849  0.98182   0.00371      9.0     73.2
+12         group_StratifiedGroupKFold  manual+lgbm       5   0.98124  0.00937    0.99533  0.96496  0.97981   0.00388      9.4     83.2
+13         group_StratifiedGroupKFold     tfidf+dt       5   0.99293  0.00539    0.99889  0.98617  0.99246   0.00099      2.4     33.4
+14         group_StratifiedGroupKFold   tfidf+lgbm       5   0.99542  0.00386    0.99979  0.99068  0.99520   0.00017      0.4     22.6
+15               original_train->test     rule ')'       1   0.96518      NaN    1.00000  0.90323  0.94916   0.00000      0.0    350.0
+16               original_train->test    manual+dt       1   0.98478      NaN    0.99429  0.96323  0.97851   0.00311     20.0    133.0
+17               original_train->test  manual+lgbm       1   0.98458      NaN    0.99429  0.96268  0.97823   0.00311     20.0    135.0
+18               original_train->test     tfidf+dt       1   0.99920      NaN    0.99834  0.99945  0.99889   0.00093      6.0      2.0
+19               original_train->test   tfidf+lgbm       1   0.99990      NaN    1.00000  0.99972  0.99986   0.00000      0.0      1.0
+20  lexical_OOD(train=original train)     rule ')'       1   0.76173      NaN    0.22078  0.78161  0.34430   0.24000    240.0     19.0
+21  lexical_OOD(train=original train)    manual+dt       1   0.18675      NaN    0.08446  0.93103  0.15488   0.87800    878.0      6.0
+22  lexical_OOD(train=original train)  manual+lgbm       1   0.18491      NaN    0.08429  0.93103  0.15458   0.88000    880.0      6.0
+23  lexical_OOD(train=original train)     tfidf+dt       1   0.74701      NaN    0.18667  0.64368  0.28941   0.24400    244.0     31.0
+24  lexical_OOD(train=original train)   tfidf+lgbm       1   0.72585      NaN    0.20282  0.82759  0.32579   0.28300    283.0     15.0
+[saved] results/e5_dataset_bias.json
+[saved] figures/e5_nn_similarity.png/.svg
+[saved] figures/e5_split_comparison.png/.svg

@@ -1,0 +1,152 @@
+{
+  "env": {
+    "python": "3.12.14",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "optuna": "4.9.0",
+    "matplotlib": "3.11.2",
+    "ml-security-jp_sha": "565def0834d063281ff0776918ad829020919752",
+    "HttpParamsDataset_sha": "926670a710283f87c05b554680facf3f9530548c",
+    "timestamp": "2026-12-21T07:11:40+0900"
+  },
+  "vectorizer": {
+    "ngram_range": [
+      1,
+      1
+    ],
+    "analyzer": "char",
+    "min_df": 0.1
+  },
+  "n_features": 43,
+  "features": [
+    " ",
+    "\"",
+    "'",
+    "(",
+    ")",
+    "*",
+    ",",
+    "-",
+    ".",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "=",
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y"
+  ],
+  "split": {
+    "seed": 101,
+    "test_size": 0.2,
+    "n_train": 24124,
+    "n_test": 6032
+  },
+  "tuner": {
+    "n_trials": 68,
+    "elapsed_sec": 712.4907917976379,
+    "best_logloss": 0.0010616512053821803,
+    "book_style_best_score_1_minus_logloss": 0.9989383487946178,
+    "best_params": {
+      "objective": "binary",
+      "metric": "binary_logloss",
+      "verbosity": -1,
+      "boosting_type": "gbdt",
+      "feature_pre_filter": false,
+      "lambda_l1": 1.6995604331872413e-05,
+      "lambda_l2": 2.728858701890845e-07,
+      "num_leaves": 177,
+      "feature_fraction": 0.5,
+      "bagging_fraction": 0.5765844256578287,
+      "bagging_freq": 6,
+      "min_child_samples": 20
+    },
+    "num_boost_round_tuning": 1000,
+    "num_boost_round_final": 100,
+    "optuna_seed": 0,
+    "lgb_cv_seed": 0
+  },
+  "test": {
+    "n": 6032,
+    "accuracy": 0.9996684350132626,
+    "precision": 1.0,
+    "recall": 0.9990846681922196,
+    "f1": 0.9995421245421245,
+    "fpr": 0.0,
+    "tn": 3847,
+    "fp": 0,
+    "fn": 2,
+    "tp": 2183,
+    "errors": 2
+  },
+  "misclassified": [
+    {
+      "payload": "-3752",
+      "attack_type": "sqli",
+      "label": 1,
+      "pred_proba": 0.0011906812666624858
+    },
+    {
+      "payload": "1wwis",
+      "attack_type": "sqli",
+      "label": 1,
+      "pred_proba": 2.66242955694366e-05
+    }
+  ],
+  "book_notebook": {
+    "n_features": 43,
+    "best_score_display": 0.9990561759048138,
+    "best_params": {
+      "lambda_l1": 1.0716032649181985e-05,
+      "lambda_l2": 0.013416023863658654,
+      "num_leaves": 112,
+      "feature_fraction": 0.452,
+      "bagging_fraction": 0.5210826190660858,
+      "bagging_freq": 3,
+      "min_child_samples": 100
+    },
+    "accuracy": 0.9996684,
+    "cm": [
+      [
+        3847,
+        0
+      ],
+      [
+        2,
+        2183
+      ]
+    ]
+  }
+}

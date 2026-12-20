@@ -1,0 +1,130 @@
+{
+  "env": {
+    "python": "3.12.14",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "optuna": "4.9.0",
+    "matplotlib": "3.11.2",
+    "ml-security-jp_sha": "565def0834d063281ff0776918ad829020919752",
+    "HttpParamsDataset_sha": "926670a710283f87c05b554680facf3f9530548c",
+    "timestamp": "2026-12-21T06:57:44+0900"
+  },
+  "split": {
+    "seed": 101,
+    "test_size": 0.2,
+    "n_train": 24124,
+    "n_test": 6032
+  },
+  "timeout_sec": 60,
+  "R4a_chapter7": {
+    "direction": "MINIMIZE",
+    "scoring": "accuracy",
+    "n_trials": 1957,
+    "elapsed_sec": 60.088160037994385,
+    "best_params": {
+      "criterion": "entropy",
+      "max_depth": 1
+    },
+    "best_cv_value": 0.9663820448706382,
+    "cv_value_range": [
+      0.9663820448706382,
+      0.9847041132850428
+    ],
+    "tree_depth": 1,
+    "n_leaves": 2,
+    "test": {
+      "n": 6032,
+      "accuracy": 0.9671750663129973,
+      "precision": 1.0,
+      "recall": 0.9093821510297483,
+      "f1": 0.9525407478427612,
+      "fpr": 0.0,
+      "tn": 3847,
+      "fp": 0,
+      "fn": 198,
+      "tp": 1987,
+      "errors": 198
+    },
+    "book_notebook": {
+      "best_params": {
+        "criterion": "entropy",
+        "max_depth": 1
+      },
+      "accuracy": 0.9671751,
+      "cm": [
+        [
+          3847,
+          0
+        ],
+        [
+          198,
+          1987
+        ]
+      ]
+    },
+    "root_split": {
+      "feature": "closing_parenthesis",
+      "threshold": 0.5
+    }
+  },
+  "R4b_practice": {
+    "direction": "MINIMIZE",
+    "scoring": "neg_log_loss",
+    "n_trials": 1953,
+    "elapsed_sec": 60.08187389373779,
+    "best_params": {
+      "criterion": "entropy",
+      "max_depth": 39
+    },
+    "best_cv_value": -0.5247181554230367,
+    "cv_value_range": [
+      -0.5247181554230367,
+      -0.0564066205095662
+    ],
+    "tree_depth": 25,
+    "n_leaves": 457,
+    "test": {
+      "n": 6032,
+      "accuracy": 0.9830901856763926,
+      "precision": 0.9841933984193398,
+      "recall": 0.9688787185354691,
+      "f1": 0.9764760147601476,
+      "fpr": 0.008838055627761892,
+      "tn": 3813,
+      "fp": 34,
+      "fn": 68,
+      "tp": 2117,
+      "errors": 102
+    },
+    "book_notebook": {
+      "best_params": {
+        "criterion": "entropy",
+        "max_depth": 39
+      },
+      "accuracy": 0.9829244,
+      "cm": [
+        [
+          3813,
+          34
+        ],
+        [
+          69,
+          2116
+        ]
+      ]
+    }
+  },
+  "R4b_random_state_sweep": {
+    "accuracy_min": 0.982261273209549,
+    "accuracy_max": 0.9832559681697612,
+    "book_cm_reproduced_by_random_state": [
+      28,
+      44
+    ]
+  }
+}

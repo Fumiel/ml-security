@@ -1,0 +1,16 @@
+data,attack_type,n,n_with_close_paren,rate
+payload_train,cmdi,59,8,0.13559322033898305
+payload_train,norm,12870,1,7.77000777000777e-05
+payload_train,path-traversal,193,0,0.0
+payload_train,sqli,7235,6577,0.909053213545266
+payload_train,xss,355,208,0.5859154929577465
+train+test,cmdi,89,13,0.14606741573033707
+train+test,norm,19304,1,5.1802735184417735e-05
+train+test,path-traversal,290,0,0.0
+train+test,sqli,10852,9844,0.9071138960560265
+train+test,xss,532,302,0.5676691729323309
+payload_full,cmdi,89,13,0.14606741573033707
+payload_full,norm,19304,1,5.1802735184417735e-05
+payload_full,path-traversal,290,0,0.0
+payload_full,sqli,10852,9844,0.9071138960560265
+payload_full,xss,532,302,0.5676691729323309

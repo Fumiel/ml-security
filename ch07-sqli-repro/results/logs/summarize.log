@@ -1,0 +1,34 @@
+                                             item                        book_notebook_value                                   measured  match
+0                         (2) 正常の平均エントロピー (train)                                   2.765808                                   2.765808   True
+1                       (2) SQLiの平均エントロピー (train)                                   4.289380                                   4.289380   True
+2                         (3) SQLiの閉じ括弧割合 (train)                                     90.91%                                     90.91%   True
+3                           (3) 正常の閉じ括弧割合 (train)                                      0.01%                                      0.01%   True
+4                  (4) 決定木 best_params (Chapter7)   {'criterion': 'entropy', 'max_depth': 1}   {'criterion': 'entropy', 'max_depth': 1}   True
+5                          (4) 決定木 正解率 (Chapter7)                                  96.71751%                                  96.71751%   True
+6                         (4) 決定木 混同行列 (Chapter7)                   [[3847, 0], [198, 1987]]                   [[3847, 0], [198, 1987]]   True
+7                    (4') 決定木 best_params (練習問題版)  {'criterion': 'entropy', 'max_depth': 39}  {'criterion': 'entropy', 'max_depth': 39}   True
+8                            (4') 決定木 正解率 (練習問題版)                                  98.29244%                                  98.30902%  False
+9                           (4') 決定木 混同行列 (練習問題版)                   [[3813, 34], [69, 2116]]                   [[3813, 34], [68, 2117]]  False
+10                                 (5) TF-IDF 特徴数                                         43                                         43   True
+11  (5) LightGBMTunerCV 'Best score' (=1-logloss)                                  0.9990562                                  0.9989383  False
+12                               (5) LightGBM 正解率                                  99.96684%                                  99.96684%   True
+13                              (5) LightGBM 混同行列                     [[3847, 0], [2, 2183]]                     [[3847, 0], [2, 2183]]   True
+14                            (6) 練習 LightGBM 正解率                                  99.96684%                                  99.96684%   True
+15                 (6) 練習 XGBoost 正解率 (公式コードの表示値)                                  99.96684%                                  99.96684%   True
+16                (6) 練習 XGBoost 目的関数値の種類数 (30試行)                        1 (全試行 0.000331565)                                          1  False
+17                              (6) 練習 アンサンブル 正解率                                  99.96684%                                  99.96684%   True
+18                             (6) 練習 アンサンブル 混同行列                     [[3847, 0], [2, 2183]]                     [[3847, 0], [2, 2183]]   True
+   experiment                                   model  accuracy  precision   recall       f1      fpr      tn    fp      fn      tp                                             note
+0         R4a             書籍 決定木 (Chapter7, minimize)   0.96718    1.00000  0.90938  0.95254  0.00000  3847.0   0.0   198.0  1987.0                                   book condition
+1         R4b      書籍 決定木 (練習, neg_log_loss minimize)   0.98309    0.98419  0.96888  0.97648  0.00884  3813.0  34.0    68.0  2117.0                                   book condition
+2          R5                      書籍 TF-IDF+LightGBM   0.99967    1.00000  0.99908  0.99954  0.00000  3847.0   0.0     2.0  2183.0          book condition (TF-IDF fit on all data)
+3          R6                             練習 LightGBM   0.99967    1.00000  0.99908  0.99954  0.00000  3847.0   0.0     2.0  2183.0                                   book condition
+4          R6                   練習 XGBoost 自身の予測 (診断)   0.63777    0.00000  0.00000  0.00000  0.00000  3847.0   0.0  2185.0     0.0           book's code evaluates LightGBM instead
+5          R6  練習 XGBoost 書籍出力のbest_params・自身の予測 (診断)   0.96718    1.00000  0.90938  0.95254  0.00000  3847.0   0.0   198.0  1987.0  book notebook's trial-0 params, own predictions
+6          R6                               練習 アンサンブル   0.99967    1.00000  0.99908  0.99954  0.00000  3847.0   0.0     2.0  2183.0                                   book condition
+7          E3                       ルール: ')' を含めばSQLi   0.96718    1.00000  0.90938  0.95254  0.00000  3847.0   0.0   198.0  1987.0                                      no learning
+8          E4                               manual+dt   0.98525    0.99481  0.96430  0.97932  0.00286  3836.0  11.0    78.0  2107.0                 tuned 40 trials, maximize CV acc
+9          E4                             manual+lgbm   0.98541    0.99434  0.96522  0.97956  0.00312  3835.0  12.0    76.0  2109.0                 tuned 40 trials, maximize CV acc
+10         E4                                tfidf+dt   0.99917    0.99908  0.99863  0.99886  0.00052  3845.0   2.0     3.0  2182.0                 tuned 40 trials, maximize CV acc
+11         E4                              tfidf+lgbm   0.99967    1.00000  0.99908  0.99954  0.00000  3847.0   0.0     2.0  2183.0                 tuned 40 trials, maximize CV acc
+[saved] results/summary_reproduction.csv, summary_official_test.csv, summary.md

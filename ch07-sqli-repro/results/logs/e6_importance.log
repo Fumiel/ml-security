@@ -1,0 +1,44 @@
+manual+dt {'test': {'n': 6032, 'accuracy': 0.9852453580901857, 'precision': 0.9948064211520302, 'recall': 0.9643020594965676, 'f1': 0.9793167557518011, 'fpr': 0.0028593709383935534, 'tn': 3836, 'fp': 11, 'fn': 78, 'tp': 2107, 'errors': 89}, 'recall_sqli_with_paren': 1.0, 'recall_sqli_without_paren': 0.6060606060606061, 'n_sqli_with_paren': 1987, 'n_sqli_without_paren': 198}
+manual+lgbm {'test': {'n': 6032, 'accuracy': 0.9854111405835544, 'precision': 0.9943422913719944, 'recall': 0.9652173913043478, 'f1': 0.9795633999071064, 'fpr': 0.0031193137509747857, 'tn': 3835, 'fp': 12, 'fn': 76, 'tp': 2109, 'errors': 88}, 'recall_sqli_with_paren': 1.0, 'recall_sqli_without_paren': 0.6161616161616161, 'n_sqli_with_paren': 1987, 'n_sqli_without_paren': 198}
+tfidf+dt {'test': {'n': 6032, 'accuracy': 0.9991710875331565, 'precision': 0.9990842490842491, 'recall': 0.9986270022883296, 'f1': 0.9988555733577478, 'fpr': 0.0005198856251624642, 'tn': 3845, 'fp': 2, 'fn': 3, 'tp': 2182, 'errors': 5}, 'recall_sqli_with_paren': 0.9994967287367891, 'recall_sqli_without_paren': 0.98989898989899, 'n_sqli_with_paren': 1987, 'n_sqli_without_paren': 198}
+tfidf+lgbm {'test': {'n': 6032, 'accuracy': 0.9996684350132626, 'precision': 1.0, 'recall': 0.9990846681922196, 'f1': 0.9995421245421245, 'fpr': 0.0, 'tn': 3847, 'fp': 0, 'fn': 2, 'tp': 2183, 'errors': 2}, 'recall_sqli_with_paren': 1.0, 'recall_sqli_without_paren': 0.98989898989899, 'n_sqli_with_paren': 1987, 'n_sqli_without_paren': 198}
+book_dt(depth1)|impurity [('closing_parenthesis', 1.0), ('length', 0.0), ('entropy', 0.0)]
+book_dt(depth1)|impurity|rank_of_close_paren 1
+book_lgbm(R3)|gain [(')', 0.4649), ('=', 0.1533), (' ', 0.1347), ('a', 0.055), ('(', 0.0447), ('-', 0.0339), ("'", 0.019), ('"', 0.0143), ('i', 0.0109), ('1', 0.0096)]
+book_lgbm(R3)|gain|rank_of_close_paren 1
+book_lgbm(R3)|split [('a', 0.0801), (' ', 0.0551), ('l', 0.0497), ('e', 0.0484), ('o', 0.0477), ('1', 0.0466), ('r', 0.0423), ('5', 0.0363), ('c', 0.0353), ('i', 0.0342)]
+book_lgbm(R3)|split|rank_of_close_paren 27
+manual+dt|impurity [(np.str_('closing_parenthesis'), 0.9087), (np.str_('length'), 0.0873), (np.str_('entropy'), 0.004)]
+manual+dt|impurity|rank_of_close_paren 1
+manual+dt|perm_acc_drop [(np.str_('closing_parenthesis'), 0.2442), (np.str_('length'), 0.198), (np.str_('entropy'), 0.0227)]
+manual+dt|perm_acc_drop|rank_of_close_paren 1
+manual+lgbm|gain [(np.str_('length'), 0.5017), (np.str_('closing_parenthesis'), 0.4772), (np.str_('entropy'), 0.0211)]
+manual+lgbm|gain|rank_of_close_paren 2
+manual+lgbm|perm_acc_drop [(np.str_('closing_parenthesis'), 0.2416), (np.str_('length'), 0.193), (np.str_('entropy'), 0.0276)]
+manual+lgbm|perm_acc_drop|rank_of_close_paren 1
+manual+lgbm|split [(np.str_('length'), 0.6938), (np.str_('entropy'), 0.2155), (np.str_('closing_parenthesis'), 0.0908)]
+manual+lgbm|split|rank_of_close_paren 3
+tfidf+dt|impurity [(')', 0.795), ('=', 0.1029), ('-', 0.0441), ('a', 0.018), ("'", 0.0118), (' ', 0.0088), ('"', 0.0065), ('o', 0.0044), ('1', 0.0021), ('e', 0.0019)]
+tfidf+dt|impurity|rank_of_close_paren 1
+tfidf+dt|perm_acc_drop [(')', 0.2235), ('=', 0.186), ('"', 0.0348), ("'", 0.0188), ('-', 0.0122), ('a', 0.0063), (' ', 0.0045), ('e', 0.0027), ('o', 0.0022), ('1', 0.0013)]
+tfidf+dt|perm_acc_drop|rank_of_close_paren 1
+tfidf+lgbm|gain [(')', 0.7066), ('(', 0.0803), ('=', 0.0747), ('-', 0.0378), ("'", 0.0344), ('"', 0.0181), ('a', 0.0173), (' ', 0.0115), ('i', 0.0029), ('o', 0.0029)]
+tfidf+lgbm|gain|rank_of_close_paren 1
+tfidf+lgbm|perm_acc_drop [(')', 0.1086), ('=', 0.0653), ('a', 0.0025), ("'", 0.0005), (' ', 0.0004), ('-', 0.0003), ('o', 0.0001), ('"', 0.0), ('n', 0.0), ('h', 0.0)]
+tfidf+lgbm|perm_acc_drop|rank_of_close_paren 1
+tfidf+lgbm|split [('=', 0.0565), (' ', 0.0523), ('1', 0.0516), ('a', 0.0487), ('-', 0.0474), ('o', 0.0456), (')', 0.0445), ("'", 0.037), ('5', 0.0323), ('c', 0.0318)]
+tfidf+lgbm|split|rank_of_close_paren 7
+         model                     ablation  n_features  accuracy    recall       fpr  fp   fn
+0     tfidf+dt                         full          43  0.999171  0.998627  0.000520   2    3
+1     tfidf+dt                  without ')'          42  0.999337  0.999085  0.000520   2    2
+2     tfidf+dt          without '(' and ')'          41  0.998674  0.998169  0.001040   4    4
+3   tfidf+lgbm                         full          43  0.999668  0.999085  0.000000   0    2
+4   tfidf+lgbm                  without ')'          42  0.999668  0.999085  0.000000   0    2
+5   tfidf+lgbm          without '(' and ')'          41  0.999668  0.999085  0.000000   0    2
+6    manual+dt                         full           3  0.985245  0.964302  0.002859  11   78
+7    manual+dt  without closing_parenthesis           2  0.948773  0.885584  0.015337  59  250
+8  manual+lgbm                         full           3  0.985411  0.965217  0.003119  12   76
+9  manual+lgbm  without closing_parenthesis           2  0.950265  0.889703  0.015337  59  241
+[saved] results/e6_importance.json
+[saved] figures/e6_importance.png/.svg
+[saved] figures/e6_ablation.png/.svg

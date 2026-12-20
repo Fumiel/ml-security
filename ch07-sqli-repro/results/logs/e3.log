@@ -1,0 +1,10 @@
+                                   eval_set        n  accuracy  precision    recall        f1       fpr       tn     fp      fn      tp  errors
+0               official_split_test(rs=101)   6032.0  0.967175   1.000000  0.909382  0.952541  0.000000   3847.0    0.0   198.0  1987.0   198.0
+1            official_split_train_cv5(mean)   4824.8  0.966382   0.999873  0.906543  0.950907  0.000065   3091.2    0.2   162.0  1571.4   162.2
+2                     all_norm+sqli(30,156)  30156.0  0.966541   0.999898  0.907114  0.951249  0.000052  19303.0    1.0  1008.0  9844.0  1009.0
+3                 original_payload_test.csv  10051.0  0.965178   1.000000  0.903235  0.949157  0.000000   6434.0    0.0   350.0  3267.0   350.0
+4  payload_test_lexical(norm vs sql-syntax)   1087.0  0.761730   0.220779  0.781609  0.344304  0.240000    760.0  240.0    19.0    68.0   259.0
+{'root_feature': 'closing_parenthesis', 'root_threshold': 0.5, 'n_test_disagreements': 0, 'n_all_disagreements': 0}
+{'threshold(len > t => sqli), chosen on train': 33, 'train_accuracy': 0.9483501906814791, 'official_split_test': {'n': 6032, 'accuracy': 0.9479442970822282, 'precision': 0.967983991995998, 'recall': 0.88558352402746, 'f1': 0.9249521988527725, 'fpr': 0.016636340005198855, 'tn': 3783, 'fp': 64, 'fn': 250, 'tp': 1935, 'errors': 314}, 'payload_test_lexical': {'n': 1087, 'accuracy': 0.14903403863845446, 'precision': 0.08183632734530938, 'recall': 0.9425287356321839, 'f1': 0.15059687786960516, 'fpr': 0.92, 'tn': 80, 'fp': 920, 'fn': 5, 'tp': 82, 'errors': 925}}
+[saved] results/e3_rule_baseline.json
+[saved] figures/e3_rule_confusion.png/.svg
